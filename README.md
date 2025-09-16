@@ -1,28 +1,18 @@
-# Hi, I'm Mamd 👋
+# Hi, I'm Mamad 👋
 
-I'm a Python learner focused on automation scripts and web apps (Flask/FastAPI → Django).
+I'm a Python developer learning automation and web development.
 
 ## 🚀 Current Focus
-- Building small tools to solve real-world problems
-- Learning clean code practices
-- Preparing for freelance projects
+- Improving my Python skills
+- Learning web frameworks like Flask, FastAPI, and Django
+- Building practical projects to strengthen my portfolio
 
 ## 🛠️ Tech Stack
 - **Languages:** Python  
-- **Web:** Flask, FastAPI (soon Django)  
-- **Tools:** Git, Linux basics, VS Code  
-
-## 🎯 Goal (6 months)
-Reach a level where I can take real freelance projects and earn **30M Toman** per month.
-
----
-
-## نمونه فارسی
-من ممد هستم و فعلاً دارم روی پایتون و ساخت ابزارهای اتوماسیون کار می‌کنم.  
-هدفم اینه که توی ۶ ماه آینده به سطحی برسم که بتونم پروژه‌های واقعی بگیرم  
-و به درآمد ماهی **۳۰ میلیون تومان** برسم.
+- **Web:** Flask, FastAPI, Django (learning)  
+- **Tools:** Git, VS Code, Linux basics  
 
 ---
 
 ## 📬 Contact
-- Issues/PRs are welcome on my repos
+- You can reach me through GitHub Issues or PRs
